@@ -6,5 +6,5 @@
 3. processor : Intel Core i3-7020U 2.30GHz
 4. RAM : 12 GB
 5. System Type : 64-bit Operating System
-![ss](Capture.PNG)
+
 
