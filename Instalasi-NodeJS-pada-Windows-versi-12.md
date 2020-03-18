@@ -6,6 +6,15 @@
 3. processor : Intel Core i3-7020U 2.30GHz
 4. RAM : 12 GB
 5. System Type : 64-bit Operating System
+
 ![image](https://user-images.githubusercontent.com/62322596/76935151-28f2e400-6923-11ea-8813-630440d135e3.png)
+
+- langkah langkah instalasi node.js
+Instalasi Node.js di Windows
+Untuk instalasi di Windows, Kamu cukup mengunduh installer yang telah disediakan untuk Windows. Buka halaman download Node.js dan klik tautan unduhan untuk Windows Installer. Jalankan installer dan ikuti panduannya seperti menginstal aplikasi lainnya pada Windows.
+
+- screenshot versi nodejs dan npm yang berhasil dipasang
+
+
 
 
