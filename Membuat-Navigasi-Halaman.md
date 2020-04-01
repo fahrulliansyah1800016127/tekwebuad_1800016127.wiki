@@ -7,4 +7,8 @@ Langkah pertama :
 Membuat file html dengan nama prak3 yang disimpan di folder tekweb_1800016127 yang sebelumnya sudah dibuat seperti gambar di bawah ini.
 
 
+Langkah kedua:
+Membuat
+
+
 
